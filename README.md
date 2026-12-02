@@ -103,5 +103,8 @@ plt.show()
 ```
 <img width="425" height="308" alt="image" src="https://github.com/user-attachments/assets/850cba5c-f610-4060-a5ff-31962e0447cf" />
 
+# Summary:
+This program uses Pandas, Matplotlib and Seaborn libraries to create a sample student dataset containing student names, marks, study hours and attendance. It uses different data visualization techniques such as Line Plot to show changes in students' marks, Bar Chart to compare their marks, Scatter Plot to identify the relationship between study hours and marks, Histogram to display the distribution of marks, Pie Chart to represent the percentage of marks, and Box Plot to identify the median, data spread and outliers. A Heatmap is used to show the correlation between marks, study hours and attendance. Pandas is used to create and manage the dataset, Matplotlib is used to draw graphs, and Seaborn is used to create the heatmap. These visualizations help us understand and compare student performance easily. I do not use other graphs because the selected visualizations are sufficient to analyze this dataset and present the required information clearly.
+
 # Result:
  Thus,The Data Visualization using matplot python library for the given datas is successfully executed.
